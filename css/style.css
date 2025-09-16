@@ -1,0 +1,131 @@
+@font-face {
+    font-family: ubuntu;
+    src: url("/fonts/Ubuntu-Regular.ttf");
+}
+
+body{
+    background-image: linear-gradient(43deg, #4158D0 0%, #C850C0 46%, #FFCC70 100%);
+    color: white;
+}
+
+*{
+    padding: 0;
+    margin: 0;
+    font-family: ubuntu;
+    text-shadow: rgba(0, 0, 0, 0.25) 0px 2px 4px;
+}
+
+#clima{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+}
+
+.hide{
+    display: none;
+}
+
+.container{
+    background-color: #5c54ed8d;
+    box-shadow: rgba(0, 0, 0, 0.25) 0px 2px 4px;
+    padding: 2rem;
+    border-radius: 1rem;
+}
+
+/*Form*/
+
+.form h3{
+    margin-bottom: 1rem;
+    text-align: center;
+}
+
+.form-input-container{
+    display: flex;
+}
+
+.form input{
+    padding: 0.8rem;
+    border:none;
+    flex: 1;
+    border-radius: 4px;
+    box-shadow: rgba(0, 0, 0, 0.25) 0px 2px 4px;
+}
+
+.form input:focus{
+    outline: none;
+}
+
+.form button{
+    padding: 0.8rem;
+    min-width: 50px;
+    margin-left: 8px;
+    background-color: #8dd0f5;
+    border: none;
+    border-radius: 4px;
+    cursor: pointer;
+    color: white;
+    margin-bottom: 1.5rem;
+    box-shadow: rgba(0, 0, 0, 0.25) 0px 2px 4px;
+}
+
+/*Clima*/
+#city{
+    padding-left: 10px;
+    padding-right: 10px;
+}
+
+#weather-data{
+    border-top: 1px solid #fff;
+    margin-bottom: 1.5rem;
+    padding-top: 1.5rem;
+    text-align: center;
+}
+
+#weather-data h2{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin-bottom: 0.6rem;
+}
+
+#weater-data h2 i{
+    font-size: 1rem;
+}
+
+#weather-data span{
+    margin: 0.6rem;
+}
+
+#weather-icon{
+    width: 50px;
+}
+
+#country{
+    box-shadow: rgba(0, 0, 0, 0.25) 0px 2px 4px;
+    height: 20px;
+}
+
+#description-container{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin: 0.6rem 0;
+}
+
+#details-container{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+#details-container #humidity{
+    border-right: 1px solid #fff;
+    margin: 0.6rem;
+    padding: 0.6rem;
+}
+
+#conteudo{
+    display: none;
+}
+
